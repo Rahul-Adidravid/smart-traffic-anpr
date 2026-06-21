@@ -70,8 +70,8 @@ smart-traffic-anpr/
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/Rahul-Adidravid/smart-traffic-anpr.git
-cd smart-traffic-anpr
+git clone https://github.com/Rahul-Adidravid/automatic-number-plate-detection-using-yolov8.git
+cd automatic-number-plate-detection-using-yolov8
 
 python3 -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
