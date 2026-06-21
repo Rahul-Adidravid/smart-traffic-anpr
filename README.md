@@ -121,7 +121,7 @@ python phase2_anpr_video.py
 ---
 
 ## 🔒 Privacy Note
-For real deployments, license plates and faces should be anonymized/blurred in stored output, in line with data-protection regulations (e.g., UAE PDPL).
+For real deployments, license plates and faces should be anonymized/blurred in stored output, in line with applicable data-protection regulations.
 
 ---
 
