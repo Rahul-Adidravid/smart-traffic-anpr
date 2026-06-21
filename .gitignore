@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac junk
+.DS_Store
+
+# Large files - DO NOT push to GitHub (over 100MB limit)
+*.mp4
+*.avi
+*.mov
+
+# Auto-downloaded model (downloads on first run)
+yolov8n.pt
+
+# Keep: .py, README, requirements.txt, license_plate_detector.pt (6MB), plates.csv
+# For demo: add a small demo.gif (under ~10MB) - GIFs are allowed
+
+# exclude for now (not ready to publish)
+phase3_speed.py
+phase4_violation.py
+runs/
+test.jpeg
